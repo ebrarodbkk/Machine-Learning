@@ -5,7 +5,7 @@ Coursework and numerical linear algebra implementations for **HBM538E: Mathemati
 
 ## Assignment 2: Linear Projections (PCA vs. LDA) & SVD Image Compression
 
-### Problem 1 — Unsupervised vs. Supervised Linear Projections in 3D (`hw2_problem1.py`)
+### Problem 1 — Unsupervised vs. Supervised Linear Projections in 3D (`PCA_LDA.py`)
 
 Compares **Principal Component Analysis (PCA)** and **Linear Discriminant Analysis (LDA)** on the standardized UCI Wine dataset ($178 \times 13$, $3$ cultivar classes) using direct eigendecomposition routines (`numpy.linalg.eigh` and `scipy.linalg.eigh`).
 
@@ -14,7 +14,7 @@ Compares **Principal Component Analysis (PCA)** and **Linear Discriminant Analys
 * **Preprocessing Check:** Demonstrates scale sensitivity in PCA (`proline` alone accounts for **99.81%** of variance without standardization) versus scale invariance in LDA.
 * **Output:** `pca_vs_lda_3d.png`
 
-### Problem 2 — SVD-Based Spectral Reconstruction & Compression (`hw2_problem2.py`)
+### Problem 2 — SVD-Based Spectral Reconstruction & Compression (`SVD.py`)
 
 Computes the full Singular Value Decomposition ($A = U \Sigma V^\top$) of the $512 \times 512$ grayscale **Couple NTSC (`5.2.08`)** test image using `numpy.linalg.svd` and evaluates rank $r$ approximations for $r \in \lbrace 5, 20, 50, 100 \rbrace$.
 
