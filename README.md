@@ -2,18 +2,6 @@
 
 Coursework and numerical linear algebra implementations for **HBM538E: Mathematical Methods in Data Analysis and Machine Learning** at Istanbul Technical University.
 
-## Repository Structure
-
-```text
-ML/
-├── README.md
-└── HW2/
-    ├── hw2_problem1.py      # 3D PCA vs. LDA on the UCI Wine dataset
-    ├── hw2_problem2.py      # SVD-based image reconstruction & compression
-    └── 5.2.08.tiff          # USC-SIPI Couple NTSC grayscale test image (512x512)
-```
-
----
 
 ## Assignment 2: Linear Projections (PCA vs. LDA) & SVD Image Compression
 
