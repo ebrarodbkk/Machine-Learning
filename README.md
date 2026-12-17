@@ -26,4 +26,4 @@ Computes the full Singular Value Decomposition ($A = U \Sigma V^\top$) of the $5
 | 100 | 99.89% | 0.033561 | 2.56x | 39.10% |
 
 * Numerically verifies the Eckart–Young–Mirsky relative error identity $\frac{\lVert A - A_r \rVert_F}{\lVert A \rVert_F} = \sqrt{1 - \eta(r)}$.
-* **Outputs:** `svd_spectrum.png`, `svd_
+
